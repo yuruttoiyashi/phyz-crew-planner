@@ -1,0 +1,7 @@
+@'
+{
+  "projects": {
+    "default": "phyz-crew-planner"
+  }
+}
+'@ | Set-Content -Encoding UTF8 .firebaserc
